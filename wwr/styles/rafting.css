@@ -1,10 +1,14 @@
 /* Splash White Water Rafting Website */
 
-/* CSS Variables */
+/* =====================================
+   CSS VARIABLES
+===================================== */
+
 :root {
     --primary-color: #0b3954;
     --secondary-color: #bfd7ea;
     --accent1-color: #087e8b;
+    --accent2-color: #ffcc66;
     --white-color: #ffffff;
 
     --heading-font: Georgia, "Times New Roman", serif;
@@ -12,6 +16,7 @@
 }
 
 /* Universal Reset */
+
 * {
     margin: 0;
     padding: 0;
@@ -19,6 +24,7 @@
 }
 
 /* Body */
+
 body {
     font-family: var(--body-font);
     color: var(--primary-color);
@@ -26,7 +32,10 @@ body {
     line-height: 1.6;
 }
 
-/* Header */
+/* =====================================
+   HEADER AND NAVIGATION
+===================================== */
+
 header {
     width: 840px;
     margin: 0 auto;
@@ -42,7 +51,6 @@ header img {
     height: auto;
 }
 
-/* Navigation */
 nav {
     display: flex;
     justify-content: space-around;
@@ -60,13 +68,17 @@ nav a:hover {
     color: var(--accent1-color);
 }
 
-/* Main Content */
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
 main {
     width: 840px;
     margin: 0 auto;
 }
 
 /* Headings and Paragraphs */
+
 h1,
 h2,
 h3 {
@@ -85,7 +97,12 @@ p {
     color: var(--primary-color);
 }
 
+/* =====================================
+   ABOUT US PAGE
+===================================== */
+
 /* Hero Section */
+
 .hero {
     position: relative;
 }
@@ -123,6 +140,7 @@ p {
 }
 
 /* History Section */
+
 .history {
     display: grid;
     grid-template-columns: 1fr 200px 1fr;
@@ -141,6 +159,7 @@ p {
 }
 
 /* Adventures Section */
+
 .adventures {
     padding: 20px 10px;
 }
@@ -169,11 +188,12 @@ p {
     font-weight: bold;
 }
 
-/* ============================== */
-/* CONTACT US PAGE */
-/* ============================== */
+/* =====================================
+   CONTACT US PAGE
+===================================== */
 
 /* Company Contact Information */
+
 .company-contact {
     padding: 20px;
     text-align: center;
@@ -191,6 +211,7 @@ p {
 }
 
 /* Map and Contact Form Layout */
+
 .contact-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -200,6 +221,7 @@ p {
 }
 
 /* Google Map */
+
 .map iframe {
     display: block;
     width: 100%;
@@ -208,6 +230,7 @@ p {
 }
 
 /* Contact Form */
+
 .contact-form {
     display: grid;
     grid-template-columns: 110px 1fr;
@@ -285,6 +308,7 @@ p {
 }
 
 /* Employee Profiles */
+
 .employee-section {
     margin: 20px 10px;
     padding: 15px;
@@ -320,7 +344,332 @@ p {
     font-weight: bold;
 }
 
-/* Footer */
+/* =====================================
+   HOME PAGE
+===================================== */
+
+/* Home Hero Section */
+
+.home-hero {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    padding: 20px;
+    text-align: center;
+    color: var(--white-color);
+    background-color: rgba(11, 57, 84, 0.75);
+    font-size: 2rem;
+}
+
+/* Welcome Section */
+
+.home-welcome {
+    padding: 25px;
+    margin: 20px 10px;
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.home-welcome h2 {
+    color: var(--primary-color);
+}
+
+.home-welcome p {
+    line-height: 1.7;
+}
+
+/* Newsletter Section */
+
+.newsletter {
+    padding: 25px;
+    margin: 20px 10px;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.newsletter h2 {
+    color: var(--white-color);
+}
+
+.newsletter p {
+    color: var(--white-color);
+}
+
+.newsletter form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto 0;
+    text-align: left;
+}
+
+.newsletter label {
+    font-weight: bold;
+    color: var(--white-color);
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 4px;
+    font-family: var(--body-font);
+}
+
+.newsletter button {
+    padding: 12px;
+    margin-top: 8px;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: var(--accent1-color);
+    color: var(--white-color);
+}
+
+/* Home Call to Action */
+
+.home-cta {
+    padding: 30px;
+    margin: 20px 10px;
+    text-align: center;
+    background-color: var(--accent1-color);
+}
+
+.home-cta h2 {
+    color: var(--white-color);
+}
+
+.home-cta p {
+    color: var(--white-color);
+}
+
+.home-cta a,
+.trips-contact a,
+.trips-final a {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 10px;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.home-cta a:hover,
+.trips-contact a:hover,
+.trips-final a:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* Home Grid Section */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px 10px;
+}
+
+.home-grid-item {
+    overflow: hidden;
+    background-color: var(--secondary-color);
+    border-radius: 5px;
+}
+
+.home-grid-item img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.home-grid-item div {
+    padding: 15px;
+}
+
+.home-grid-item h2 {
+    margin-bottom: 10px;
+}
+
+.home-grid-item p {
+    line-height: 1.6;
+}
+
+/* =====================================
+   TRIPS PAGE
+===================================== */
+
+/* Trips Hero Section */
+
+.trips-hero {
+    padding: 45px 20px;
+    margin: 20px 10px;
+    text-align: center;
+    background-color: var(--primary-color);
+}
+
+.trips-hero h1 {
+    color: var(--accent2-color);
+    font-size: 2rem;
+}
+
+.trips-hero p {
+    color: var(--white-color);
+    line-height: 1.7;
+}
+
+/* Trips Contact Section */
+
+.trips-contact {
+    padding: 25px;
+    margin: 20px 10px;
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.trips-contact h2 {
+    color: var(--primary-color);
+}
+
+.trips-contact p {
+    line-height: 1.7;
+}
+
+/* Trip Descriptions */
+
+.trip-descriptions {
+    padding: 20px 10px;
+}
+
+.trip-descriptions > h2 {
+    margin-bottom: 20px;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.trip-card {
+    overflow: hidden;
+    background-color: var(--secondary-color);
+    border-radius: 5px;
+    border: 1px solid var(--primary-color);
+}
+
+.trip-card img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.trip-content {
+    padding: 12px;
+}
+
+.trip-content h3 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.trip-content p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.trip-content ul {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.trip-content li {
+    margin-bottom: 6px;
+}
+
+/* Available Trips Table */
+
+.trip-table {
+    padding: 20px 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.trip-table h2 {
+    margin-bottom: 15px;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.trip-table th {
+    padding: 12px 8px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.trip-table td {
+    padding: 12px 8px;
+    border: 1px solid var(--secondary-color);
+}
+
+.trip-table tbody tr:nth-child(even) {
+    background-color: var(--secondary-color);
+}
+
+.trip-table tbody tr:hover {
+    background-color: var(--accent2-color);
+}
+
+/* Final Trips Call to Action */
+
+.trips-final {
+    padding: 30px;
+    margin: 20px 10px;
+    text-align: center;
+    background-color: var(--accent1-color);
+}
+
+.trips-final h2 {
+    color: var(--white-color);
+}
+
+.trips-final p {
+    color: var(--white-color);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
 footer {
     width: 840px;
     margin: 20px auto 0;
@@ -336,6 +685,7 @@ footer p {
 }
 
 /* Social Media Icons */
+
 .socialmedia {
     display: flex;
     justify-content: flex-end;
@@ -352,7 +702,10 @@ footer p {
     height: 30px;
 }
 
-/* Responsive Layout */
+/* =====================================
+   RESPONSIVE LAYOUT
+===================================== */
+
 @media screen and (max-width: 860px) {
 
     header,
@@ -396,13 +749,41 @@ footer p {
         grid-column: 1;
     }
 
+    .home-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .trip-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .home-hero img {
+        height: 320px;
+    }
+
+    .trip-card img {
+        height: 200px;
+    }
+
+    .trip-table {
+        overflow-x: auto;
+    }
+
+    .trip-table table {
+        min-width: 600px;
+    }
+
     footer {
         flex-wrap: wrap;
         gap: 15px;
     }
+
 }
 
-/* Small Screen Layout */
+/* =====================================
+   SMALL SCREEN LAYOUT
+===================================== */
+
 @media screen and (max-width: 600px) {
 
     nav {
@@ -438,6 +819,38 @@ footer p {
 
     .employee-section {
         margin: 15px 5px;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero img {
+        height: 250px;
+    }
+
+    .home-hero h1 {
+        font-size: 1.4rem;
+    }
+
+    .trips-hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .newsletter,
+    .home-welcome,
+    .home-cta,
+    .trips-contact,
+    .trips-final {
+        padding: 18px;
+    }
+
+    .home-grid-item img {
+        height: 220px;
     }
 
 }
